@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
+<meta name="format-detection" content="telephone=no">
+<title>Vlad Rybalchenko, AI Automation</title>
+<meta name="description" content="Process audits, AI agents, CRM and dashboards for the team.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vlad Rybalchenko, AI Automation">
+<meta property="og:description" content="Process audits, AI agents, CRM and dashboards for the team.">
+<meta property="og:url" content="https://vlagrin.github.io/en/automation/">
+<meta property="og:image" content="https://vlagrin.github.io/img/photo.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>body{margin:0} [hidden]{display:none!important}</style>
+<style>
+
+:root{
+  --bg:#15171a; --panel:#1c1f23; --panel-2:#22262b; --line:#2f343a; --ink:#eceef0; --muted:#9097a0; --soft:#c6cbd1;
+  --silver-1:#ffffff; --silver-2:#b9bec5; --silver-3:#6f757d;
+  --f-display:'Oswald','Arial Narrow',Impact,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--ink); font:15px/1.6 var(--f-body); -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1200px 700px at 75% -10%, #2a2e34 0%, transparent 60%)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--silver-2); outline-offset:3px; border-radius:6px}
+.wrap{max-width:1200px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.metal{background:linear-gradient(180deg,var(--silver-1) 0%,var(--silver-2) 48%,var(--silver-3) 100%); -webkit-background-clip:text; background-clip:text; color:transparent; padding-block:.2em .1em}
+.ic{width:22px; height:22px; flex:none; color:var(--silver-2)}
+.label{font:600 12px/1 var(--f-body); letter-spacing:.16em; text-transform:uppercase; color:var(--muted)}
+
+nav{display:flex; justify-content:flex-end; align-items:center; gap:16px; padding-block:22px; position:relative; z-index:3}
+.links{display:flex; gap:28px; align-items:center}
+.links a{font:600 12px/1 var(--f-body); letter-spacing:.14em; text-transform:uppercase; text-decoration:none; color:var(--ink); opacity:.8}
+.links a:hover{opacity:1}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:12px 20px; border-radius:999px; font:600 12px/1 var(--f-body);
+  letter-spacing:.12em; text-transform:uppercase; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:transparent; cursor:pointer}
+.btn .ic{width:16px; height:16px}
+.btn.solid{background:linear-gradient(180deg,#f4f5f6,#b7bcc2); color:#15171a; border-color:transparent; opacity:1}
+.btn.solid .ic{color:#15171a}
+
+.hero{position:relative; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); min-height:560px; align-items:end; padding-bottom:28px}
+.hero-text{position:relative; z-index:2; padding-block:40px 10px; display:flex; flex-direction:column; gap:22px; min-width:0}
+.hero h1{margin:0; font:700 clamp(40px, var(--hvw, 10.5vw), var(--hmax)) / .88 var(--f-display); text-transform:uppercase; letter-spacing:-.005em; text-wrap:balance}
+.hero h1 span{display:block}
+.hero .lead{max-width:48ch; font-size:16.5px; color:var(--soft); margin:0}
+.hero .who{font:500 14px/1.4 var(--f-body); color:var(--muted)}
+.hero .who b{color:var(--ink); font-weight:600}
+.cta-row{display:flex; flex-wrap:wrap; gap:14px; align-items:center}
+.portrait{position:absolute; right:max(-2%, -14px); top:-110px; bottom:-30px; width:min(56%, 600px); z-index:1; pointer-events:none}
+.portrait img{width:100%; height:100%; object-fit:cover; object-position:56% 24%; filter:grayscale(1) contrast(1.06) brightness(.8);
+  -webkit-mask-image:radial-gradient(ellipse 58% 60% at 58% 40%, #000 38%, rgba(0,0,0,.6) 58%, transparent 82%);
+  mask-image:radial-gradient(ellipse 58% 60% at 58% 40%, #000 38%, rgba(0,0,0,.6) 58%, transparent 82%)}
+.ring{position:absolute; right:-16px; top:10px; width:360px; height:360px; border:1px solid var(--line); border-radius:50%; z-index:0}
+.goal{position:absolute; right:0; bottom:34px; z-index:2; text-align:right; display:flex; flex-direction:column; gap:4px}
+.goal b{font:700 30px/1 var(--f-display); text-transform:uppercase}
+.goal span{font:600 11px/1.3 var(--f-body); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+
+.panel{background:linear-gradient(180deg,var(--panel-2),var(--panel)); border:1px solid var(--line); border-radius:14px}
+.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:26px 18px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px; min-width:0}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{font:500 clamp(30px,3.8vw,46px)/1 var(--f-display); font-variant-numeric:tabular-nums; white-space:nowrap}
+.stat span{font:600 11px/1.45 var(--f-body); letter-spacing:.1em; text-transform:uppercase; color:var(--muted); max-width:24ch}
+
+section{margin-top:clamp(48px,7vw,80px)}
+.sec-head{display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:18px}
+.works{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+.work{position:relative; overflow:hidden; border-radius:14px; border:1px solid var(--line); background:var(--panel); aspect-ratio:4/3.4;
+  display:flex; flex-direction:column; justify-content:flex-end; min-width:0; max-width:100%; text-decoration:none}
+.work img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:grayscale(.85) brightness(.62)}
+.work::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(14,16,18,.95) 0%,rgba(14,16,18,.35) 55%,rgba(14,16,18,.1) 100%)}
+.work .body{position:relative; z-index:2; padding:22px 72px 22px 22px; display:flex; flex-direction:column; gap:8px}
+.work h3{margin:0; font:500 clamp(22px,2.2vw,28px)/1.08 var(--f-body); letter-spacing:-.01em}
+.work p{margin:0; font:600 11px/1.5 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:#b4bac1}
+.work .go{position:absolute; right:18px; bottom:18px; z-index:2; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.35); display:grid; place-items:center}
+.work .go .ic{width:18px; height:18px; color:var(--ink)}
+.work.text,.work.pipe{background:radial-gradient(420px 260px at 85% 0%, #3a3f46 0%, transparent 70%), linear-gradient(160deg,#2a2e33,#1a1d21)}
+.work.text::after,.work.pipe::after{display:none}
+.work.text h3{font:700 clamp(28px,3vw,38px)/1 var(--f-display); text-transform:uppercase}
+.work .chain{position:absolute; inset:22px 22px auto 22px; z-index:1}
+.chain{margin:0; padding:0; display:flex; flex-direction:column; gap:7px}
+.chain li{list-style:none; display:grid; grid-template-columns:26px minmax(0,1fr); align-items:center; gap:10px;
+  font:600 12px/1 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:var(--soft)}
+.chain i{font:500 11px/26px var(--f-body); font-style:normal; text-align:center; width:26px; height:26px; border-radius:50%; border:1px solid #4a5058; color:var(--muted)}
+.chain li span{padding:8px 12px; border-radius:8px; background:rgba(255,255,255,.04); border:1px solid #353a41}
+
+.skills{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.skills .skill:not(.nomedia){grid-column:1/-1}
+.skill{display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(20px,3vw,40px); padding:clamp(20px,3vw,32px); align-items:center}
+.skill.flip{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.skill.flip .s-text{order:2}
+.skill.nomedia{grid-template-columns:minmax(0,1fr); align-items:start}
+.s-text{display:flex; flex-direction:column; gap:12px; min-width:0}
+.s-text .ic{width:30px; height:30px}
+.s-text .btn .ic{width:16px; height:16px}
+.s-text h3{margin:0; font:700 clamp(26px,3vw,36px)/1 var(--f-display); text-transform:uppercase}
+.s-text p{margin:0; color:var(--soft); max-width:56ch}
+.s-text .tl{font:600 12px/1.4 var(--f-body); letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.s-text .repo{display:inline-flex; align-items:center; gap:8px; align-self:flex-start; margin-top:4px}
+.s-media{min-width:0; display:grid; gap:12px}
+.s-media.videos{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.s-media.imgs{grid-template-columns:minmax(0,1fr)}
+.s-media figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.s-media img{width:100%; max-width:100%; max-height:560px; object-fit:contain; object-position:center top; display:block; border-radius:10px; border:1px solid var(--line)}
+.s-media video{width:100%; max-width:100%; aspect-ratio:9/16; object-fit:cover; display:block; border-radius:12px; border:1px solid var(--line); background:#0f1113}
+.s-media figcaption{font-size:12.5px; color:var(--muted)}
+.s-media .chain{padding:18px; border-radius:12px; border:1px solid var(--line); background:linear-gradient(160deg,#25292e,#1a1d21)}
+
+.edu{padding:20px 24px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center}
+.edu b{font-weight:600}
+.edu span{color:var(--muted)}
+
+
+.jobs{display:flex; flex-direction:column; gap:16px}
+.job{padding:clamp(20px,3vw,32px); display:flex; flex-direction:column; gap:14px}
+.job-head{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 20px; align-items:baseline}
+.job h3{margin:0; font:700 clamp(22px,2.6vw,30px)/1.1 var(--f-display); text-transform:uppercase; letter-spacing:.005em}
+.job h3 a{text-decoration:none}
+.job .pos{width:100%; font-weight:600; color:var(--soft)}
+.job .jlinks{display:flex; flex-wrap:wrap; gap:10px}
+.period{font:600 12px/1 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.jtext{display:flex; flex-direction:column; gap:12px; max-width:76ch; min-width:0}
+.jtext p{margin:0; color:var(--soft); font-size:16px}
+.jtext ul{margin:0; padding-left:20px; display:flex; flex-direction:column; gap:8px; color:var(--soft)}
+.jtext li::marker{color:var(--silver-3)}
+.group{margin:28px 0 0; font:700 clamp(28px,3.6vw,42px)/1 var(--f-display); text-transform:uppercase}
+.group:first-child{margin-top:0}
+.job,.oth{scroll-margin-top:16px}
+.jpart{display:flex; flex-direction:column; gap:12px; padding-top:20px; border-top:1px solid var(--line); min-width:0}
+.jpart h4{margin:0; font:700 19px/1.3 var(--f-body)}
+.stats-label{margin:0 0 12px; font-size:13px; color:var(--muted)}
+.gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.gallery{align-items:start}
+.gallery.one{grid-template-columns:minmax(0,680px)}
+.gallery figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.gallery img{width:100%; max-width:100%; display:block; border-radius:10px; border:1px solid var(--line)}
+.gallery figcaption{font-size:12.5px; color:var(--muted)}
+
+.jside{display:grid; grid-template-columns:minmax(0,1fr) 260px; gap:20px; align-items:start}
+a.inl{color:var(--ink); text-decoration:underline; text-decoration-color:var(--silver-3); text-underline-offset:3px}
+a.inl:hover{text-decoration-color:var(--ink)}
+.jleft{display:flex; flex-direction:column; gap:18px; min-width:0} .jside figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.jside img{width:100%; max-width:100%; display:block; border-radius:10px; border:1px solid var(--line)}
+.jside figcaption{font-size:12.5px; color:var(--muted)}
+
+.others{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.oth{display:grid; grid-template-columns:150px minmax(0,1fr); gap:18px; padding:16px; min-width:0}
+.oth .media{width:150px; height:170px; border-radius:10px; overflow:hidden; border:1px solid var(--line); background:#191c20}
+.oth .media img{width:100%; height:100%; object-fit:cover; object-position:top}
+.oth h4{margin:0; font:700 15px/1.3 var(--f-body)}
+.oth h4 a{text-decoration:none; border-bottom:1px solid var(--silver-3)}
+.oth .period{display:block; margin:6px 0 8px}
+.oth p{margin:0; color:var(--muted); font-size:14px}
+.tag{display:inline-block; margin-left:8px; padding:3px 8px; border-radius:999px; font:700 10px/1.4 var(--f-body); letter-spacing:.1em; text-transform:uppercase;
+  color:#15171a; background:linear-gradient(180deg,#f4f5f6,#b7bcc2); vertical-align:2px}
+
+.final{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); overflow:hidden; position:relative}
+.final::before{content:""; position:absolute; inset:0; background:linear-gradient(115deg,transparent 18%,rgba(255,255,255,.12) 34%,transparent 52%); pointer-events:none}
+.final-l{padding:clamp(26px,4vw,40px); display:flex; flex-direction:column; justify-content:space-between; gap:22px; position:relative}
+.final h2{margin:0; font:700 clamp(38px,5.4vw,64px)/.92 var(--f-display); text-transform:uppercase}
+.final p{margin:0; color:var(--soft); max-width:46ch}
+.final-r{padding:clamp(22px,3.5vw,36px); border-left:1px solid var(--line); display:flex; flex-direction:column; justify-content:center; gap:4px; position:relative}
+.contact{display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:12px; align-items:center; padding:10px 0}
+.contact .v{overflow-wrap:anywhere; user-select:all; text-decoration:none}
+.copy{font:600 11px/1 var(--f-body); letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:999px; padding:7px 11px; cursor:pointer}
+.copy:hover{color:var(--ink); border-color:var(--silver-3)}
+footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; padding-block:28px 36px; color:var(--muted); font-size:13px}
+
+@media (max-width:900px){
+  .links a:not(.btn){display:none}
+  .hero{grid-template-columns:minmax(0,1fr); min-height:0; padding-top:260px}
+  .portrait{top:-90px; bottom:auto; height:400px; width:min(86%, 460px)}
+  .portrait img{-webkit-mask-image:radial-gradient(ellipse 60% 58% at 55% 42%, #000 35%, rgba(0,0,0,.55) 58%, transparent 80%);
+    mask-image:radial-gradient(ellipse 60% 58% at 55% 42%, #000 35%, rgba(0,0,0,.55) 58%, transparent 80%)}
+  .ring{width:260px; height:260px; right:-16px; top:-40px}
+  .goal{position:static; text-align:left; margin-top:8px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .works,.others,.gallery,.gallery.one,.jside{grid-template-columns:minmax(0,1fr)}
+  .jside figure{max-width:320px}
+  .skills{grid-template-columns:minmax(0,1fr)}
+  .skill,.skill.flip{grid-template-columns:minmax(0,1fr)}
+  .skill.flip .s-text{order:0}
+  .final{grid-template-columns:minmax(0,1fr)}
+  .final-r{border-left:0; border-top:1px solid var(--line)}
+}
+@media (max-width:560px){
+  .hero h1{font-size:clamp(30px, var(--hvw-s, 13vw), 64px)}
+  .portrait{width:94%; height:340px}
+  .hero{padding-top:220px}
+  .s-media.videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .oth{grid-template-columns:96px minmax(0,1fr); gap:14px}
+  .oth .media{width:96px; height:120px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn,.copy,.links a{transition:opacity .15s,color .15s,border-color .15s}
+  .work img{transition:filter .3s, transform .5s}
+  a.work:hover img{filter:grayscale(.3) brightness(.7); transform:scale(1.02)}
+}
+
+.vwrap{position:relative}
+.vplay{position:absolute; inset:0; width:100%; border:0; border-radius:12px; padding:0; cursor:pointer; color:#fff;
+  background:rgba(10,12,14,.28); display:grid; place-items:center; font:600 13px/1.3 var(--f-body)}
+.vplay span{min-width:60px; height:60px; padding:0 14px; border-radius:999px; background:rgba(15,17,19,.78);
+  border:1px solid rgba(255,255,255,.4); display:grid; place-items:center}
+.vplay[disabled]{cursor:progress}
+.vplay:focus-visible{outline:2px solid var(--silver-2); outline-offset:3px}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="top" style="--hmax:84px; --hvw:6.6vw; --hvw-s:10vw">
+<nav><div class="links"><a href="#skills">Skills</a><a href="#exp">Experience</a><a href="#contact">Contact</a><a class="btn solid" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Message me <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></nav>
+<header class="hero"><div class="ring"></div><div class="portrait"><img src="../../img/photo.jpg" alt="Vladislav Rybalchenko" width="652" height="815"></div><div class="hero-text"><span class="label">Process audit · AI agents · CRM · dashboards</span><h1 class="metal"><span>AI Agents</span><span>&amp; Automation</span></h1><div class="who"><b>Vladislav Rybalchenko</b> · 18</div><p class="lead">I figure out how a company works, find the bottlenecks and automate them. I build AI agents, automations and dashboards the team can easily read.</p><div class="cta-row"><a class="btn solid" href="#exp">See experience <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Telegram @Grinkevith</a></div></div><div class="goal"><span>Goal</span><b class="metal">Head</b><span>of AI</span></div></header>
+<p class="stats-label">Results of the ELECTRON MOTORS automations, company report as of September 5, 2026</p>
+<div class="panel stats"><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5"/></svg><b class="metal">220</b><span>conversations handled by the AI qualifier in six weeks</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3.3 3.9 2 4.5 5"/></svg><b class="metal">112</b><span>deals it created in the CRM</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><b class="metal">≈70</b><span>calls a day reviewed by AI</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><b class="metal">22</b><span>paid deals found outside the reports</span></div></div>
+<section id="skills"><div class="sec-head"><span class="label">What I know and work with</span></div><div class="skills">
+<article class="panel skill"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3 class="metal">Company audit</h3><p>I know how to run an audit: map the processes, find problems and bottlenecks, assess the level of digitalization and see what can be automated.</p><p>I know how to interview employees, decide what to do first and what second, and what to hand over to the people who run the process themselves. They know the details best, so the rollout turns out better.</p><div class="tl">Interviews · process map · priorities · rollout</div></div><div class="s-media"><ol class="chain"><li><i>01</i><span>Interviews</span></li><li><i>02</i><span>Process map</span></li><li><i>03</i><span>Bottlenecks</span></li><li><i>04</i><span>Priorities</span></li><li><i>05</i><span>Rollout</span></li></ol></div></article>
+<article class="panel skill flip"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg><h3 class="metal">Dashboards for the team</h3><p>I build clear, easy-to-use dashboards where the team tracks the metrics the company needs.</p><p>First I find out which decisions are made from these numbers and where the data comes from. Then I put plan, actual and variance on one screen.</p><div class="tl">CRM · Google Sheets · Instagram API · Postgres</div></div><div class="s-media imgs"><figure><img src="../../img/dash-posts.jpg" alt="Blog dashboard: post breakdown" loading="lazy"><figcaption>Blog dashboard: post breakdown</figcaption></figure></div></article>
+<article class="panel skill nomedia"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><h3 class="metal">Tools</h3><p>CRM: pipelines, stages, fields, automation rules, workflows, REST API and webhooks.</p><p>Claude Code: skills, subagents, hooks and MCP. I connect models through OpenRouter, transcribe speech with Whisper and collect Instagram data through Apify.</p><p>Higgsfield, HeyGen and ElevenLabs: video, avatars and voiceover.</p><div class="tl">CRM · Claude Code · OpenRouter · Whisper · Apify · Higgsfield</div></div></article>
+<article class="panel skill nomedia"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3 class="metal">Code</h3><p>I am a third-year software development student. I understand Python code and build automations in it with Claude Code. C# is the language I know best; I read code at a junior level. I know the basics of Java, JavaScript and C++.</p><p>I understand how operating systems, APIs, webhooks, databases and servers work. In projects I have worked with FastAPI, Postgres, Docker and GitHub.</p><div class="tl">Python · C# · FastAPI · Postgres · Docker · GitHub</div></div></article>
+</div></section>
+<section id="exp"><div class="sec-head"><span class="label">Relevant experience</span></div><div class="jobs">
+<h2 class="group metal">Experience at ELECTRON MOTORS</h2>
+<article class="panel job"><div class="job-head">
+<h3 class="metal"><a href="https://electronmotors.ru" target="_blank" rel="noopener">ELECTRON MOTORS, electric motorcycles and electric vehicles</a></h3>
+<span class="period">2026</span>
+<div class="pos">Automating the company together with its owner</div>
+</div>
+<div class="jlinks"><a class="btn" href="https://electronmotors.ru" target="_blank" rel="noopener">electronmotors.ru <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://t.me/berenberge" target="_blank" rel="noopener">Evgeny Berenberg’s Telegram channel <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+<div class="jtext"><p>Together with the owner, I automated the company from absolute zero. The team’s shared system now has 100+ agents and automations for sales, finance, warehouse, service and marketing. The most useful ones are below. The results are taken from the company’s external report as of September 5, 2026.</p></div>
+<div class="jpart"><h4>CRM integrator agent</h4><div class="jtext"><p>Tasks are assigned in Telegram by text or voice. The agent studies the portal, drafts a plan and makes the changes: pipelines, stages, fields, automation rules and triggers, workflows, required fields by stage, CRM roles and deal card layouts.</p><p>Where the REST API is not enough, a PHP module on the self-hosted CRM server takes over. Through internal classes it changes automation rules, workflow templates, required fields and roles.</p><p>Routine changes go through a test portal first; pipelines on the two portals are matched by name. What needs approval is decided by code, not by the model. Automation rules, workflows, stage deletions and bulk edits on the production portal are confirmed by a person with a button.</p><p>Before an automation rule or a workflow is changed, a copy is saved. Deals are updated in batches of 50 commands, at no more than two requests per second. If a manager has already changed a deal, the agent will not overwrite it. A bulk edit can be rolled back from a snapshot. If the connection drops during a write, a retry is blocked until the result has been checked against the portal.</p></div></div>
+<div class="jpart"><h4>AI lead qualifier</h4><div class="jtext"><p>Replies to new customers around the clock in Telegram, VK, MAX, on Avito (Russia’s largest classifieds site) and in the website chat. It finds out the type of request, the model, the budget and the purchase timeline, fills in the deal fields and leaves the manager a short summary. It does not overwrite the manager’s replies; deal stages are moved by CRM automation rules.</p><p>In the first month and a half: 220 conversations, 58 qualified leads and 112 deals in the CRM. The main model cost ₽79 (about $1) per qualified lead.</p></div></div>
+<div class="jpart"><h4>Sales quality control</h4><div class="jtext"><p>Calls used to be spot-checked; now a model reviews all of them, about 70 a day. In the evening the head of sales gets a summary. Checklist scores are backed by quotes: code checks whether the quote is in the transcript and zeroes the score without it.</p><p>CRM checks found 22 paid deals that were not in any report and surfaced 291 stuck deals where the money had already been received.</p></div></div>
+<div class="jpart"><h4>“Company Pulse” dashboard</h4><div class="jtext"><p>Pulls actuals from the CRM and targets from Google Sheets. Shows plan vs. actual by department: revenue, margin, conversion, calls, advertising, service and purchasing. During working hours the data refreshes every hour, and each employee has their own access level.</p></div><div class="gallery one"><figure><img src="../../img/dashboard.jpg" alt="“Company Pulse”. Financial figures are hidden" loading="lazy"><figcaption>“Company Pulse”. Financial figures are hidden</figcaption></figure></div></div>
+<div class="jpart"><h4>In-house end-to-end analytics</h4><div class="jtext"><p>Links ad spend from Yandex Direct and Avito, visits from Yandex Metrica and deals from the CRM. Calculates CPL, CAC, ad spend as a share of revenue and ROMI by channel. In a reconciliation with Roistat, the number of sales matched and revenue matched to the ruble.</p></div></div>
+
+</article>
+<h2 class="group metal">Experience in content marketing</h2>
+<article class="panel job"><div class="job-head">
+<h3 class="metal"><a href="https://berenberg-ai.ru" target="_blank" rel="noopener">Berenberg AI, the blog of the owner of ELECTRON MOTORS</a></h3>
+<span class="period">since September 2026</span>
+<div class="pos">Running the blog end to end and automating it</div>
+</div>
+<div class="jlinks"><a class="btn" href="https://t.me/berenberge" target="_blank" rel="noopener">Evgeny Berenberg’s Telegram channel <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://www.instagram.com/berenberrrg/" target="_blank" rel="noopener">Instagram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://www.threads.com/@berenberrrg" target="_blank" rel="noopener">Threads <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+<div class="jtext"><p>I run the blog end to end and create content, including with AI tools. I built a system of AI agents in Claude Code for the blog: they look for topics, write copy, help with editing, publish videos and collect stats.</p></div>
+<div class="jpart"><h4>Topic research</h4><div class="jtext"><p>The system collects a large set of videos from the niche and compares the ones that took off with the same creators’ ordinary videos. Agents transcribe the breakout videos, work out why they performed and suggest topics for the blog.</p></div></div>
+<div class="jpart"><h4>Agents for Threads</h4><div class="jtext"><p>Posts are prepared by a team of agents: one develops the idea, another writes the text, a third reads it the way a random reader would, and an editor agent strips out AI-sounding phrasing so the post reads like natural speech. A human publishes.</p><p>In 30 days the account got about 190K views (November 2026).</p></div><div class="gallery one"><figure><img src="../../img/acc-threads.jpg" alt="Threads: 190,735 recent views, November 2026" loading="lazy"><figcaption>Threads: 190,735 recent views, November 2026</figcaption></figure></div></div>
+<div class="jpart"><h4>Editing</h4><div class="jtext"><p>Agents transcribe speech, cut pauses, make subtitles and graphics, and assemble a CapCut project. A human approves the script and polishes the video.</p></div></div>
+<div class="jpart"><h4>Publishing to social media</h4><div class="jtext"><p>A bot takes finished videos from a queue, prepares the video and the cover, and publishes them on schedule. A person approves the schedule with one button. The bot currently posts to Instagram and already supports YouTube and Rutube: only account access is missing.</p></div><div class="gallery one"><figure><img src="../../img/dash-vykladka.jpg" alt="Publishing calendar" loading="lazy"><figcaption>Publishing calendar</figcaption></figure></div></div>
+<div class="jpart"><h4>Dashboard</h4><div class="jtext"><p>Instagram, YouTube and Threads stats are collected in one place. It shows which topics and formats work, and the status of all the agents is visible here too.</p></div><div class="gallery"><figure><img src="../../img/dash-ig.jpg" alt="Instagram, 90 days" loading="lazy"><figcaption>Instagram, 90 days</figcaption></figure><figure><img src="../../img/dash-agents.jpg" alt="Status of the blog’s agents" loading="lazy"><figcaption>Status of the blog’s agents</figcaption></figure></div></div>
+
+</article>
+<h2 class="group metal">AI every day</h2>
+<article class="panel job"><div class="job-head">
+<h3 class="metal">My own AI tools</h3>
+</div>
+<div class="jtext"><p>I use AI heavily in everyday life. A personal assistant built on Claude Code turns voice notes and meeting transcripts into tasks and events in Notion, YouGile and Google Calendar.</p><p>I vibe-code apps for my own needs. I have dyslexia, so I built a program that reads selected text aloud in Windows at the press of a hotkey. It makes work easier and faster.</p></div>
+
+</article>
+</div></section>
+<section><div class="sec-head"><span class="label">Other experience</span></div><div class="others">
+<div class="panel oth" id="rezaryad"><div class="media"><img src="../../img/rez-top.jpg" alt="" loading="lazy"></div><div><h4><a href="https://rezaryad.ru" target="_blank" rel="noopener">REZARYAD, a battery-swap station startup for couriers</a></h4><span class="period">2025–2026</span><p>Joined as the first employee and ran operations: contractors, technical specs (including for the charging cabinets), investors and applications to venture funds. Ran social media end to end: Instagram passed 1,000 followers in a month, and one video got 70.4K views.</p></div></div>
+<div class="panel oth" id="mom"><div class="media"><img src="../../img/mom.jpg" alt="" loading="lazy"></div><div><h4><a href="https://manofmatch.online" target="_blank" rel="noopener">Man of Match, an apparel brand for football (soccer) fans</a><span class="tag">My content</span></h4><span class="period">2025–2026</span><p>Founded the brand and handled marketing and branding myself. Grew the Telegram channel to 2,300 subscribers at its peak. The brand fulfilled 800+ orders; 2026 revenue: ₽2,432,000 (≈$30K). Set up the processes so the brand needed my attention once a month, on the day a batch shipped.</p></div></div>
+<div class="panel oth" id="direct"><div class="media"><img src="../../img/wb.jpg" alt="" loading="lazy"></div><div><h4>Yandex Direct ads for apparel brands on Wildberries</h4><span class="period">2024</span><p>Set up and ran ads for the neprostogen brand on Wildberries, Russia’s largest online marketplace: up to 1,200 sales a month.</p></div></div>
+</div></section>
+<section><div class="sec-head"><span class="label">Education</span></div><div class="panel edu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><b>College, Software Development program</b><span>third year, currently enrolled</span></div></section>
+<section id="contact" class="panel final"><div class="final-l"><h2 class="metal">Let’s<br>work<br>together</h2><p>I am genuinely interested in this field. I am ready to join a team in any role and grow within it. My goal for the next few years: Head of AI.</p><div><a class="btn solid" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Message me on Telegram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></div><div class="final-r">
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="v">+7 919 968 61 51</span><button class="copy" type="button" data-copy="+7 919 968 61 51">Copy</button></div>
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="v">VlaGrrin@yandex.ru</span><button class="copy" type="button" data-copy="VlaGrrin@yandex.ru">Copy</button></div>
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 4.5-4.5"/></svg><a class="v" href="https://t.me/Grinkevith" target="_blank" rel="noopener">@Grinkevith</a><button class="copy" type="button" data-copy="@Grinkevith">Copy</button></div>
+</div></section>
+<footer><span>Vladislav Rybalchenko, 2026</span><a href="#top" style="text-decoration:none">Back to top ↑</a></footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = b.getAttribute('data-copy'), v = b.parentElement.querySelector('.v');
+    function done(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1600); }
+    function fallback(){ var r = document.createRange(); r.selectNodeContents(v); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; }
+    try { navigator.clipboard.writeText(t).then(done, fallback); } catch(e){ fallback(); }
+  });
+});
+// only one video plays at a time
+document.querySelectorAll('video').forEach(function(v){
+  v.addEventListener('play', function(){ document.querySelectorAll('video').forEach(function(o){ if(o !== v) o.pause(); }); });
+});
+</script>
+
+
+<script>
+document.querySelectorAll('video[data-src]').forEach(function(v){
+  var btn = v.parentElement.querySelector('.vplay'), label = btn.querySelector('span');
+  function show(text){ btn.hidden = false; btn.disabled = false; label.textContent = text; }
+  function play(){
+    var p = v.play();
+    if (p && p.catch) p.catch(function(){  });
+  }
+  function ready(url){ v.src = url; v.controls = true; btn.hidden = true; play(); }
+  btn.addEventListener('click', async function(){
+    btn.disabled = true; label.textContent = 'Loading';
+    try {
+      var r = await fetch(v.dataset.src);
+      if (!r.ok) throw new Error(r.status);
+      var total = +r.headers.get('Content-Length') || 0, parts = [], got = 0;
+      if (r.body && r.body.getReader) {
+        var reader = r.body.getReader(), step;
+        while (!(step = await reader.read()).done) {
+          parts.push(step.value); got += step.value.length;
+          if (total && !r.headers.get('Content-Encoding')) label.textContent = Math.min(99, Math.round(got / total * 100)) + '%';
+        }
+      } else { parts.push(await r.arrayBuffer()); }
+      ready(URL.createObjectURL(new Blob(parts, {type: 'video/mp4'})));
+    } catch (err) { show('Could not load, tap again'); }
+  });
+});
+</script>
+</body>
+</html>

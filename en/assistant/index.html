@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#15171a">
+<meta name="format-detection" content="telephone=no">
+<title>Vlad Rybalchenko, Business Assistant</title>
+<meta name="description" content="Operations, negotiations, partnerships and automation.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Vlad Rybalchenko, Business Assistant">
+<meta property="og:description" content="Operations, negotiations, partnerships and automation.">
+<meta property="og:url" content="https://vlagrin.github.io/en/assistant/">
+<meta property="og:image" content="https://vlagrin.github.io/img/photo.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>body{margin:0} [hidden]{display:none!important}</style>
+<style>
+
+:root{
+  --bg:#15171a; --panel:#1c1f23; --panel-2:#22262b; --line:#2f343a; --ink:#eceef0; --muted:#9097a0; --soft:#c6cbd1;
+  --silver-1:#ffffff; --silver-2:#b9bec5; --silver-3:#6f757d;
+  --f-display:'Oswald','Arial Narrow',Impact,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--ink); font:15px/1.6 var(--f-body); -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(1200px 700px at 75% -10%, #2a2e34 0%, transparent 60%)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--silver-2); outline-offset:3px; border-radius:6px}
+.wrap{max-width:1200px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.metal{background:linear-gradient(180deg,var(--silver-1) 0%,var(--silver-2) 48%,var(--silver-3) 100%); -webkit-background-clip:text; background-clip:text; color:transparent; padding-block:.2em .1em}
+.ic{width:22px; height:22px; flex:none; color:var(--silver-2)}
+.label{font:600 12px/1 var(--f-body); letter-spacing:.16em; text-transform:uppercase; color:var(--muted)}
+
+nav{display:flex; justify-content:flex-end; align-items:center; gap:16px; padding-block:22px; position:relative; z-index:3}
+.links{display:flex; gap:28px; align-items:center}
+.links a{font:600 12px/1 var(--f-body); letter-spacing:.14em; text-transform:uppercase; text-decoration:none; color:var(--ink); opacity:.8}
+.links a:hover{opacity:1}
+.btn{display:inline-flex; align-items:center; gap:10px; padding:12px 20px; border-radius:999px; font:600 12px/1 var(--f-body);
+  letter-spacing:.12em; text-transform:uppercase; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:transparent; cursor:pointer}
+.btn .ic{width:16px; height:16px}
+.btn.solid{background:linear-gradient(180deg,#f4f5f6,#b7bcc2); color:#15171a; border-color:transparent; opacity:1}
+.btn.solid .ic{color:#15171a}
+
+.hero{position:relative; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); min-height:560px; align-items:end; padding-bottom:28px}
+.hero-text{position:relative; z-index:2; padding-block:40px 10px; display:flex; flex-direction:column; gap:22px; min-width:0}
+.hero h1{margin:0; font:700 clamp(40px, var(--hvw, 10.5vw), var(--hmax)) / .88 var(--f-display); text-transform:uppercase; letter-spacing:-.005em; text-wrap:balance}
+.hero h1 span{display:block}
+.hero .lead{max-width:48ch; font-size:16.5px; color:var(--soft); margin:0}
+.hero .who{font:500 14px/1.4 var(--f-body); color:var(--muted)}
+.hero .who b{color:var(--ink); font-weight:600}
+.cta-row{display:flex; flex-wrap:wrap; gap:14px; align-items:center}
+.portrait{position:absolute; right:max(-2%, -14px); top:-110px; bottom:-30px; width:min(56%, 600px); z-index:1; pointer-events:none}
+.portrait img{width:100%; height:100%; object-fit:cover; object-position:56% 24%; filter:grayscale(1) contrast(1.06) brightness(.8);
+  -webkit-mask-image:radial-gradient(ellipse 58% 60% at 58% 40%, #000 38%, rgba(0,0,0,.6) 58%, transparent 82%);
+  mask-image:radial-gradient(ellipse 58% 60% at 58% 40%, #000 38%, rgba(0,0,0,.6) 58%, transparent 82%)}
+.ring{position:absolute; right:-16px; top:10px; width:360px; height:360px; border:1px solid var(--line); border-radius:50%; z-index:0}
+.goal{position:absolute; right:0; bottom:34px; z-index:2; text-align:right; display:flex; flex-direction:column; gap:4px}
+.goal b{font:700 30px/1 var(--f-display); text-transform:uppercase}
+.goal span{font:600 11px/1.3 var(--f-body); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+
+.panel{background:linear-gradient(180deg,var(--panel-2),var(--panel)); border:1px solid var(--line); border-radius:14px}
+.stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:26px 18px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px; min-width:0}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{font:500 clamp(30px,3.8vw,46px)/1 var(--f-display); font-variant-numeric:tabular-nums; white-space:nowrap}
+.stat span{font:600 11px/1.45 var(--f-body); letter-spacing:.1em; text-transform:uppercase; color:var(--muted); max-width:24ch}
+
+section{margin-top:clamp(48px,7vw,80px)}
+.sec-head{display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:18px}
+.works{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+.work{position:relative; overflow:hidden; border-radius:14px; border:1px solid var(--line); background:var(--panel); aspect-ratio:4/3.4;
+  display:flex; flex-direction:column; justify-content:flex-end; min-width:0; max-width:100%; text-decoration:none}
+.work img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:grayscale(.85) brightness(.62)}
+.work::after{content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(14,16,18,.95) 0%,rgba(14,16,18,.35) 55%,rgba(14,16,18,.1) 100%)}
+.work .body{position:relative; z-index:2; padding:22px 72px 22px 22px; display:flex; flex-direction:column; gap:8px}
+.work h3{margin:0; font:500 clamp(22px,2.2vw,28px)/1.08 var(--f-body); letter-spacing:-.01em}
+.work p{margin:0; font:600 11px/1.5 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:#b4bac1}
+.work .go{position:absolute; right:18px; bottom:18px; z-index:2; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.35); display:grid; place-items:center}
+.work .go .ic{width:18px; height:18px; color:var(--ink)}
+.work.text,.work.pipe{background:radial-gradient(420px 260px at 85% 0%, #3a3f46 0%, transparent 70%), linear-gradient(160deg,#2a2e33,#1a1d21)}
+.work.text::after,.work.pipe::after{display:none}
+.work.text h3{font:700 clamp(28px,3vw,38px)/1 var(--f-display); text-transform:uppercase}
+.work .chain{position:absolute; inset:22px 22px auto 22px; z-index:1}
+.chain{margin:0; padding:0; display:flex; flex-direction:column; gap:7px}
+.chain li{list-style:none; display:grid; grid-template-columns:26px minmax(0,1fr); align-items:center; gap:10px;
+  font:600 12px/1 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:var(--soft)}
+.chain i{font:500 11px/26px var(--f-body); font-style:normal; text-align:center; width:26px; height:26px; border-radius:50%; border:1px solid #4a5058; color:var(--muted)}
+.chain li span{padding:8px 12px; border-radius:8px; background:rgba(255,255,255,.04); border:1px solid #353a41}
+
+.skills{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.skills .skill:not(.nomedia){grid-column:1/-1}
+.skill{display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(20px,3vw,40px); padding:clamp(20px,3vw,32px); align-items:center}
+.skill.flip{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.skill.flip .s-text{order:2}
+.skill.nomedia{grid-template-columns:minmax(0,1fr); align-items:start}
+.s-text{display:flex; flex-direction:column; gap:12px; min-width:0}
+.s-text .ic{width:30px; height:30px}
+.s-text .btn .ic{width:16px; height:16px}
+.s-text h3{margin:0; font:700 clamp(26px,3vw,36px)/1 var(--f-display); text-transform:uppercase}
+.s-text p{margin:0; color:var(--soft); max-width:56ch}
+.s-text .tl{font:600 12px/1.4 var(--f-body); letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.s-text .repo{display:inline-flex; align-items:center; gap:8px; align-self:flex-start; margin-top:4px}
+.s-media{min-width:0; display:grid; gap:12px}
+.s-media.videos{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.s-media.imgs{grid-template-columns:minmax(0,1fr)}
+.s-media figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.s-media img{width:100%; max-width:100%; max-height:560px; object-fit:contain; object-position:center top; display:block; border-radius:10px; border:1px solid var(--line)}
+.s-media video{width:100%; max-width:100%; aspect-ratio:9/16; object-fit:cover; display:block; border-radius:12px; border:1px solid var(--line); background:#0f1113}
+.s-media figcaption{font-size:12.5px; color:var(--muted)}
+.s-media .chain{padding:18px; border-radius:12px; border:1px solid var(--line); background:linear-gradient(160deg,#25292e,#1a1d21)}
+
+.edu{padding:20px 24px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center}
+.edu b{font-weight:600}
+.edu span{color:var(--muted)}
+
+
+.jobs{display:flex; flex-direction:column; gap:16px}
+.job{padding:clamp(20px,3vw,32px); display:flex; flex-direction:column; gap:14px}
+.job-head{display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 20px; align-items:baseline}
+.job h3{margin:0; font:700 clamp(22px,2.6vw,30px)/1.1 var(--f-display); text-transform:uppercase; letter-spacing:.005em}
+.job h3 a{text-decoration:none}
+.job .pos{width:100%; font-weight:600; color:var(--soft)}
+.job .jlinks{display:flex; flex-wrap:wrap; gap:10px}
+.period{font:600 12px/1 var(--f-body); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.jtext{display:flex; flex-direction:column; gap:12px; max-width:76ch; min-width:0}
+.jtext p{margin:0; color:var(--soft); font-size:16px}
+.jtext ul{margin:0; padding-left:20px; display:flex; flex-direction:column; gap:8px; color:var(--soft)}
+.jtext li::marker{color:var(--silver-3)}
+.group{margin:28px 0 0; font:700 clamp(28px,3.6vw,42px)/1 var(--f-display); text-transform:uppercase}
+.group:first-child{margin-top:0}
+.job,.oth{scroll-margin-top:16px}
+.jpart{display:flex; flex-direction:column; gap:12px; padding-top:20px; border-top:1px solid var(--line); min-width:0}
+.jpart h4{margin:0; font:700 19px/1.3 var(--f-body)}
+.stats-label{margin:0 0 12px; font-size:13px; color:var(--muted)}
+.gallery{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.gallery{align-items:start}
+.gallery.one{grid-template-columns:minmax(0,680px)}
+.gallery figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.gallery img{width:100%; max-width:100%; display:block; border-radius:10px; border:1px solid var(--line)}
+.gallery figcaption{font-size:12.5px; color:var(--muted)}
+
+.jside{display:grid; grid-template-columns:minmax(0,1fr) 260px; gap:20px; align-items:start}
+a.inl{color:var(--ink); text-decoration:underline; text-decoration-color:var(--silver-3); text-underline-offset:3px}
+a.inl:hover{text-decoration-color:var(--ink)}
+.jleft{display:flex; flex-direction:column; gap:18px; min-width:0} .jside figure{margin:0; display:flex; flex-direction:column; gap:6px; min-width:0}
+.jside img{width:100%; max-width:100%; display:block; border-radius:10px; border:1px solid var(--line)}
+.jside figcaption{font-size:12.5px; color:var(--muted)}
+
+.others{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.oth{display:grid; grid-template-columns:150px minmax(0,1fr); gap:18px; padding:16px; min-width:0}
+.oth .media{width:150px; height:170px; border-radius:10px; overflow:hidden; border:1px solid var(--line); background:#191c20}
+.oth .media img{width:100%; height:100%; object-fit:cover; object-position:top}
+.oth h4{margin:0; font:700 15px/1.3 var(--f-body)}
+.oth h4 a{text-decoration:none; border-bottom:1px solid var(--silver-3)}
+.oth .period{display:block; margin:6px 0 8px}
+.oth p{margin:0; color:var(--muted); font-size:14px}
+.tag{display:inline-block; margin-left:8px; padding:3px 8px; border-radius:999px; font:700 10px/1.4 var(--f-body); letter-spacing:.1em; text-transform:uppercase;
+  color:#15171a; background:linear-gradient(180deg,#f4f5f6,#b7bcc2); vertical-align:2px}
+
+.final{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); overflow:hidden; position:relative}
+.final::before{content:""; position:absolute; inset:0; background:linear-gradient(115deg,transparent 18%,rgba(255,255,255,.12) 34%,transparent 52%); pointer-events:none}
+.final-l{padding:clamp(26px,4vw,40px); display:flex; flex-direction:column; justify-content:space-between; gap:22px; position:relative}
+.final h2{margin:0; font:700 clamp(38px,5.4vw,64px)/.92 var(--f-display); text-transform:uppercase}
+.final p{margin:0; color:var(--soft); max-width:46ch}
+.final-r{padding:clamp(22px,3.5vw,36px); border-left:1px solid var(--line); display:flex; flex-direction:column; justify-content:center; gap:4px; position:relative}
+.contact{display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:12px; align-items:center; padding:10px 0}
+.contact .v{overflow-wrap:anywhere; user-select:all; text-decoration:none}
+.copy{font:600 11px/1 var(--f-body); letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--line); background:transparent; color:var(--muted); border-radius:999px; padding:7px 11px; cursor:pointer}
+.copy:hover{color:var(--ink); border-color:var(--silver-3)}
+footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; padding-block:28px 36px; color:var(--muted); font-size:13px}
+
+@media (max-width:900px){
+  .links a:not(.btn){display:none}
+  .hero{grid-template-columns:minmax(0,1fr); min-height:0; padding-top:260px}
+  .portrait{top:-90px; bottom:auto; height:400px; width:min(86%, 460px)}
+  .portrait img{-webkit-mask-image:radial-gradient(ellipse 60% 58% at 55% 42%, #000 35%, rgba(0,0,0,.55) 58%, transparent 80%);
+    mask-image:radial-gradient(ellipse 60% 58% at 55% 42%, #000 35%, rgba(0,0,0,.55) 58%, transparent 80%)}
+  .ring{width:260px; height:260px; right:-16px; top:-40px}
+  .goal{position:static; text-align:left; margin-top:8px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .works,.others,.gallery,.gallery.one,.jside{grid-template-columns:minmax(0,1fr)}
+  .jside figure{max-width:320px}
+  .skills{grid-template-columns:minmax(0,1fr)}
+  .skill,.skill.flip{grid-template-columns:minmax(0,1fr)}
+  .skill.flip .s-text{order:0}
+  .final{grid-template-columns:minmax(0,1fr)}
+  .final-r{border-left:0; border-top:1px solid var(--line)}
+}
+@media (max-width:560px){
+  .hero h1{font-size:clamp(30px, var(--hvw-s, 13vw), 64px)}
+  .portrait{width:94%; height:340px}
+  .hero{padding-top:220px}
+  .s-media.videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .oth{grid-template-columns:96px minmax(0,1fr); gap:14px}
+  .oth .media{width:96px; height:120px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn,.copy,.links a{transition:opacity .15s,color .15s,border-color .15s}
+  .work img{transition:filter .3s, transform .5s}
+  a.work:hover img{filter:grayscale(.3) brightness(.7); transform:scale(1.02)}
+}
+
+.vwrap{position:relative}
+.vplay{position:absolute; inset:0; width:100%; border:0; border-radius:12px; padding:0; cursor:pointer; color:#fff;
+  background:rgba(10,12,14,.28); display:grid; place-items:center; font:600 13px/1.3 var(--f-body)}
+.vplay span{min-width:60px; height:60px; padding:0 14px; border-radius:999px; background:rgba(15,17,19,.78);
+  border:1px solid rgba(255,255,255,.4); display:grid; place-items:center}
+.vplay[disabled]{cursor:progress}
+.vplay:focus-visible{outline:2px solid var(--silver-2); outline-offset:3px}
+</style>
+</head>
+<body>
+
+<div class="wrap" id="top" style="--hmax:150px; --hvw:10.5vw; --hvw-s:13vw">
+<nav><div class="links"><a href="#skills">Scope</a><a href="#exp">Experience</a><a href="#contact">Contact</a><a class="btn solid" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Message me <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></nav>
+<header class="hero"><div class="ring"></div><div class="portrait"><img src="../../img/photo.jpg" alt="Vladislav Rybalchenko" width="652" height="815"></div><div class="hero-text"><span class="label">Operations · negotiations · partnerships · automation</span><h1 class="metal"><span>Business</span><span>Assistant</span></h1><div class="who"><b>Vladislav Rybalchenko</b> · 18</div><p class="lead">I understand how a company works and take full ownership of tasks. I built my own brand from scratch, ran a startup’s operations, negotiations and contractors, and took part in automating a company.</p><div class="cta-row"><a class="btn solid" href="#exp">See experience <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Telegram @Grinkevith</a></div></div><div class="goal"><span>Goal</span><b class="metal">COO</b><span>chief operating officer</span></div></header>
+<div class="panel stats"><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg><b class="metal">₽2.43M</b><span>2026 revenue of the brand I founded (≈$30K)</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b class="metal">800+</b><span>orders fulfilled by my brand</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3.3 3.9 2 4.5 5"/></svg><b class="metal">2,300</b><span>subscribers of my brand’s channel at peak</span></div><div class="stat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 4.5-4.5"/></svg><b class="metal">1,077</b><span>followers on REZARYAD’s Instagram, built from zero</span></div></div>
+<section id="skills"><div class="sec-head"><span class="label">What I can take on</span></div><div class="skills">
+<article class="panel skill"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg><h3 class="metal">The whole business</h3><p>I built the apparel brand <a class="inl" href="#mom">Man of Match</a> from scratch and went the whole way: product, marketing, branding, sales and operations. The brand fulfilled 800+ orders.</p><p>That is why I see how a task affects sales, money and customers. I plan the work myself and see it through to the result.</p><div class="tl">Product · marketing · sales · operations</div><a class="btn repo" href="#mom">More about the brand <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div><div class="s-media imgs"><figure><img src="../../img/mom.jpg" alt="The Man of Match brand’s Telegram channel" loading="lazy"><figcaption>The Man of Match brand’s Telegram channel</figcaption></figure></div></article>
+<article class="panel skill nomedia"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.3.3 3.9 2 4.5 5"/></svg><h3 class="metal">Negotiations and partnerships</h3><p>At <a class="inl" href="#rezaryad">REZARYAD</a> I dealt with the city Department of Transport, Kruti Kolesa, Wize Power and other leading players in the electric transport market.</p><p>I know how to work with contractors in China: I managed battery development and the launch of charging cabinets with them end to end.</p><div class="tl">Partners · city government · contractors in China</div><a class="btn repo" href="#rezaryad">Experience at REZARYAD <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article>
+<article class="panel skill nomedia"><div class="s-text"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><h3 class="metal">Processes and automation</h3><p>I took part in automating <a class="inl" href="#electron">ELECTRON MOTORS</a>. Together with the team we built 100+ agents and automations.</p><p>I understand how to run an audit and interviews, find bottlenecks and assess the level of digitalization. I know how to decide what to automate first and what second, and what to hand over to the employees who run the process.</p><div class="tl">Audit · interviews · priorities · AI agents</div><a class="btn repo" href="#electron">Experience at ELECTRON MOTORS <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article>
+</div></section>
+<section id="exp"><div class="sec-head"><span class="label">Relevant experience</span></div><div class="jobs">
+<article class="panel job" id="rezaryad"><div class="job-head">
+<h3 class="metal"><a href="https://rezaryad.ru" target="_blank" rel="noopener">REZARYAD, a battery-swap station startup for couriers</a></h3>
+<span class="period">2025–2026</span>
+<div class="pos">Startup operations</div>
+</div>
+<div class="jlinks"><a class="btn" href="https://rezaryad.ru" target="_blank" rel="noopener">rezaryad.ru <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://www.instagram.com/rezaryad01/" target="_blank" rel="noopener">Instagram @rezaryad01 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+<div class="jtext"><p>I handled operations for the whole startup: negotiations and partners, contractors in China, equipment launch, trade shows and social media. I ran team meetings, hired assistants for the executives, talked to investors and applied to venture funds.</p></div>
+<div class="jpart"><h4>Negotiations and partners</h4><div class="jtext"><p>I dealt with the city Department of Transport in person. I set up meetings with Velobike (the city’s bike-share operator), the rental service Kruti Kolesa, Dubai-based Wize Power and other leading players in the electric transport market.</p></div><div class="jlinks"><a class="btn" href="https://wize-power.com/" target="_blank" rel="noopener">Wize Power, a battery-swap station network <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div><div class="gallery one"><figure><img src="../../img/wize.jpg" alt="Wize Power’s website: battery swapping for delivery e-motorcycles in the UAE" loading="lazy"><figcaption>Wize Power’s website: battery swapping for delivery e-motorcycles in the UAE</figcaption></figure></div></div>
+<div class="jpart"><h4>Battery development with manufacturers in China</h4><div class="jtext"><p>I managed the development of a battery with Chinese manufacturers end to end: aligned the requirements, discussed the tasks with management, kept in touch with suppliers and took the agreements through to samples.</p><p>I do not have a deep technical background; I am studying to be a programmer. That was enough to understand the requirements and speak the same language as the engineers.</p></div><div class="gallery one"><figure><img src="../../img/rez-battery.jpg" alt="REZARYAD battery technical specification, July 2026" loading="lazy"><figcaption>REZARYAD battery technical specification, July 2026</figcaption></figure></div></div>
+<div class="jpart"><h4>Equipment launch</h4><div class="jtext"><p>For several months I worked on getting the pilot charging cabinets into working condition. I tracked down the problems, kept in touch with the Chinese contractors and led the debugging until the equipment worked.</p></div></div>
+<div class="jpart"><h4>Trade shows and forums</h4><div class="jtext"><p>I organized booths at the <a class="inl" href="https://motospring.ru/" target="_blank" rel="noopener">Motovesna</a> motorcycle show and at <a class="inl" href="https://e-dvizh.ru/" target="_blank" rel="noopener">ELECTRO//DVIZHENIE</a>, an industry forum on electric transport. At Motovesna I sold at the booth myself when the sales managers were busy.</p></div><div class="gallery"><figure><img src="../../img/motovesna.jpg" alt="The ELECTRON MOTORS and REZARYAD booth at Motovesna" loading="lazy"><figcaption>The ELECTRON MOTORS and REZARYAD booth at Motovesna</figcaption></figure><figure><img src="../../img/rez-cabinet.jpg" alt="A REZARYAD charging cabinet at ELECTRO//DVIZHENIE" loading="lazy"><figcaption>A REZARYAD charging cabinet at ELECTRO//DVIZHENIE</figcaption></figure></div></div>
+<div class="jpart"><h4>Social media from absolute zero</h4><div class="jtext"><p>I ran Instagram end to end and passed 1,000 followers in about 30 days. I also worked on the website, lead generation and interviews with couriers.</p></div><div class="gallery"><figure><img src="../../img/rez-ig.jpg" alt="REZARYAD’s Instagram: 1,077 followers" loading="lazy"><figcaption>REZARYAD’s Instagram: 1,077 followers</figcaption></figure><figure><img src="../../img/rez-reels.jpg" alt="The account’s videos and their views" loading="lazy"><figcaption>The account’s videos and their views</figcaption></figure></div></div>
+
+</article>
+<article class="panel job" id="mom"><div class="job-head">
+<h3 class="metal"><a href="https://manofmatch.online" target="_blank" rel="noopener">Man of Match, an apparel brand for football (soccer) fans</a></h3>
+<span class="period">2025–2026</span>
+<div class="pos">Brand founder</div>
+</div>
+<div class="jside"><div class="jleft"><div class="jtext"><p>I built the brand from scratch on my own and handled everything: product, branding, marketing, content, sales and operations.</p></div><div class="jpart"><h4>Marketing and content</h4><div class="jtext"><p>All marketing and content marketing was on me: I came up with ideas, made videos and posts, and ran the Telegram channel. At its peak I had grown it to 2,300 subscribers.</p></div></div><div class="jpart"><h4>Product and operations</h4><div class="jtext"><p>I was responsible for the product and managed the design and manufacturing contractors. I set up the processes so that operations needed attention once a month, on the day a batch shipped.</p></div></div><div class="jpart"><h4>Sales</h4><div class="jtext"><p>I built the website and the sales funnel and talked to customers myself. The brand fulfilled 800+ orders; 2026 revenue: ₽2,432,000 (≈$30K).</p></div></div></div><figure><img src="../../img/mom.jpg" alt="The brand’s channel today, after I left the project. At its peak it had 2,300 subscribers" loading="lazy"><figcaption>The brand’s channel today, after I left the project. At its peak it had 2,300 subscribers</figcaption></figure></div>
+
+</article>
+<article class="panel job" id="electron"><div class="job-head">
+<h3 class="metal"><a href="https://electronmotors.ru" target="_blank" rel="noopener">ELECTRON MOTORS, electric motorcycles and electric vehicles</a></h3>
+<span class="period">2025–2026</span>
+<div class="pos">Executive assistant, then automation</div>
+</div>
+<div class="jlinks"><a class="btn" href="https://electronmotors.ru" target="_blank" rel="noopener">electronmotors.ru <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+<div class="jtext"><p>I started as an executive assistant: I arranged meetings and helped with day-to-day work tasks.</p><p>Then I took part in automating the company: together with the team we built 100+ AI agents and automations for sales, finance, warehouse, service and marketing. Agents took over the departments’ routine work. Revenue grew noticeably, 1.5x compared with 2025, and headcount was cut almost in half.</p></div>
+<div class="gallery one"><figure><img src="../../img/dashboard.jpg" alt="“Company Pulse”: plan vs. actual by department. Financial figures are hidden" loading="lazy"><figcaption>“Company Pulse”: plan vs. actual by department. Financial figures are hidden</figcaption></figure></div>
+</article>
+<article class="panel job" id="berenberg"><div class="job-head">
+<h3 class="metal"><a href="https://berenberg-ai.ru" target="_blank" rel="noopener">Berenberg AI, an entrepreneur’s personal brand</a></h3>
+<span class="period">since September 2026</span>
+<div class="pos">Building a personal brand end to end</div>
+</div>
+<div class="jlinks"><a class="btn" href="https://t.me/berenberge" target="_blank" rel="noopener">Evgeny Berenberg’s Telegram channel <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://www.instagram.com/berenberrrg/" target="_blank" rel="noopener">Instagram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="btn" href="https://berenberg-ai.ru" target="_blank" rel="noopener">berenberg-ai.ru <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+<div class="jtext"><p>After ELECTRON MOTORS, the CEO and I started working on his personal brand, just the two of us. I run everything end to end: I manage the tasks and keep track of deadlines. It takes him one shooting day a week.</p><p>I analyze the market, build the content strategy, write scripts for the shoots and manage contractors. I built detailed analytics in a dashboard to track the metrics. I automate routine processes with AI: for example, publishing the videos is handled entirely by an agent.</p></div>
+<div class="gallery"><figure><img src="../../img/acc-ig.jpg" alt="The Instagram account I produce" loading="lazy"><figcaption>The Instagram account I produce</figcaption></figure><figure><img src="../../img/dash-ig.jpg" alt="The dashboard we use to review results" loading="lazy"><figcaption>The dashboard we use to review results</figcaption></figure></div>
+</article>
+</div></section>
+<section><div class="sec-head"><span class="label">Other experience</span></div><div class="others">
+<div class="panel oth" id="direct"><div class="media"><img src="../../img/wb.jpg" alt="" loading="lazy"></div><div><h4>Yandex Direct ads for apparel brands on Wildberries</h4><span class="period">2024</span><p>Set up and ran ads for the neprostogen brand on Wildberries, Russia’s largest online marketplace: up to 1,200 sales a month.</p></div></div>
+<div class="panel oth" id="podcast"><div class="media"><img src="../../img/podcast.jpg" alt="" loading="lazy"></div><div><h4><a href="https://music.yandex.ru/album/11801099" target="_blank" rel="noopener">“Mom, I’m in Advertising” podcast</a></h4><span class="period">2022</span><p>Sound and episode editing.</p></div></div>
+</div></section>
+<section><div class="sec-head"><span class="label">Education</span></div><div class="panel edu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><b>College, Software Development program</b><span>third year, currently enrolled</span></div></section>
+<section id="contact" class="panel final"><div class="final-l"><h2 class="metal">Let’s<br>work<br>together</h2><p>I am genuinely interested in this field. I am ready to join a team in any role and grow within it. My goal for the next few years: Chief Operating Officer.</p><div><a class="btn solid" href="https://t.me/Grinkevith" target="_blank" rel="noopener">Message me on Telegram <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></div><div class="final-r">
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="v">+7 919 968 61 51</span><button class="copy" type="button" data-copy="+7 919 968 61 51">Copy</button></div>
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="v">VlaGrrin@yandex.ru</span><button class="copy" type="button" data-copy="VlaGrrin@yandex.ru">Copy</button></div>
+<div class="contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 4.5-4.5"/></svg><a class="v" href="https://t.me/Grinkevith" target="_blank" rel="noopener">@Grinkevith</a><button class="copy" type="button" data-copy="@Grinkevith">Copy</button></div>
+</div></section>
+<footer><span>Vladislav Rybalchenko, 2026</span><a href="#top" style="text-decoration:none">Back to top ↑</a></footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = b.getAttribute('data-copy'), v = b.parentElement.querySelector('.v');
+    function done(){ b.textContent = 'Copied'; setTimeout(function(){ b.textContent = 'Copy'; }, 1600); }
+    function fallback(){ var r = document.createRange(); r.selectNodeContents(v); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; }
+    try { navigator.clipboard.writeText(t).then(done, fallback); } catch(e){ fallback(); }
+  });
+});
+// only one video plays at a time
+document.querySelectorAll('video').forEach(function(v){
+  v.addEventListener('play', function(){ document.querySelectorAll('video').forEach(function(o){ if(o !== v) o.pause(); }); });
+});
+</script>
+
+
+<script>
+document.querySelectorAll('video[data-src]').forEach(function(v){
+  var btn = v.parentElement.querySelector('.vplay'), label = btn.querySelector('span');
+  function show(text){ btn.hidden = false; btn.disabled = false; label.textContent = text; }
+  function play(){
+    var p = v.play();
+    if (p && p.catch) p.catch(function(){  });
+  }
+  function ready(url){ v.src = url; v.controls = true; btn.hidden = true; play(); }
+  btn.addEventListener('click', async function(){
+    btn.disabled = true; label.textContent = 'Loading';
+    try {
+      var r = await fetch(v.dataset.src);
+      if (!r.ok) throw new Error(r.status);
+      var total = +r.headers.get('Content-Length') || 0, parts = [], got = 0;
+      if (r.body && r.body.getReader) {
+        var reader = r.body.getReader(), step;
+        while (!(step = await reader.read()).done) {
+          parts.push(step.value); got += step.value.length;
+          if (total && !r.headers.get('Content-Encoding')) label.textContent = Math.min(99, Math.round(got / total * 100)) + '%';
+        }
+      } else { parts.push(await r.arrayBuffer()); }
+      ready(URL.createObjectURL(new Blob(parts, {type: 'video/mp4'})));
+    } catch (err) { show('Could not load, tap again'); }
+  });
+});
+</script>
+</body>
+</html>
